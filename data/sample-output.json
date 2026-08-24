@@ -1,0 +1,22 @@
+[
+  {
+    "type": "organicResult",
+    "query": "OpenAI",
+    "queryId": "5519578e64416d7ca87c9d1f",
+    "region": "us-en",
+    "safeSearch": "Moderate",
+    "pagesFetched": 1,
+    "organicResultsFound": 5,
+    "paginationStoppedReason": "max_results_reached",
+    "fetchedAt": "2026-08-24T08:53:05.942821+00:00",
+    "resultId": "5e0daa044968945e105fff34198278e9",
+    "page": 1,
+    "pagePosition": 1,
+    "position": 1,
+    "title": "Official site",
+    "url": "https://openai.com/",
+    "domain": "openai.com",
+    "displayUrl": "openai.com",
+    "description": "OpenAI"
+  }
+]

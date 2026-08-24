@@ -1,0 +1,2 @@
+type,resultId,query,queryId,region,safeSearch,page,pagePosition,position,title,url,domain,displayUrl,description,pagesFetched,organicResultsFound,paginationStoppedReason,fetchedAt
+organicResult,5e0daa044968945e105fff34198278e9,OpenAI,5519578e64416d7ca87c9d1f,us-en,Moderate,1,1,1,Official site,https://openai.com/,openai.com,openai.com,OpenAI,1,5,max_results_reached,2026-08-24T08:53:05.942821+00:00

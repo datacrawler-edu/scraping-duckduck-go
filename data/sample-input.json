@@ -1,0 +1,9 @@
+{
+  "queries": [
+    "OpenAI"
+  ],
+  "maxResultsPerQuery": 5,
+  "maxPagesPerQuery": 1,
+  "region": "us-en",
+  "safeSearch": "Moderate"
+}
